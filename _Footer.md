@@ -1,0 +1,1 @@
+Copyright Social Opinion 2020
